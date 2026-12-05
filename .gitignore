@@ -26,3 +26,8 @@ dist-ssr
 .env
 .env.*
 !.env.example
+# Local prototype backups
+prototype-review/
+
+# Local Supabase CLI state
+supabase/.temp/
